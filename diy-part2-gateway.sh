@@ -154,6 +154,8 @@ config_package_add autocore
 config_package_add lm-sensors-detect
 # nano 替代 vim
 config_package_add nano
+# qemu-guest-agent：PVE 虚拟机优雅关机/重启
+config_package_add qemu-ga
 # upnp
 config_package_add luci-app-upnp
 # autoreboot
